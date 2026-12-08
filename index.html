@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>clipper: a personal clip and upload tool for YouTube</title>
+<meta name="description" content="clipper is a personal desktop tool that turns long videos into clips and uploads them, privately, to its owner's own YouTube channel.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./">clipper</a>
+  <nav>
+    <a href="./">Home</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+</header>
+
+<main>
+  <h1>clipper</h1>
+  <p class="meta">A personal desktop tool for the TriggerSmart Clips YouTube channel</p>
+
+  <p>clipper runs on its owner's Windows PC. It turns long recordings and livestreams into shorter
+  clips, then uploads each finished clip to the owner's own YouTube channel as a <strong>private</strong>
+  video. The owner reviews every video in YouTube Studio and decides by hand whether to publish it.</p>
+
+  <div class="yt-note">
+    <strong>Uses YouTube API Services.</strong> clipper uses the YouTube Data API to upload videos and
+    thumbnails and to confirm which channel it is signed in to. By using clipper you agree to be bound by the
+    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+  </div>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Finds the best parts of a long video and cuts them into clips on the owner's computer.</li>
+    <li>Writes titles, descriptions and tags for each clip and builds its thumbnail.</li>
+    <li>Signs in with Google (OAuth 2.0) so the owner grants access to their own channel.</li>
+    <li>Checks that it is signed in to the owner's locked channel before every upload.</li>
+    <li>Uploads each clip as <strong>private</strong>, then reads the video back to confirm its channel,
+    privacy status and title.</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>It never publishes a video or makes one public or unlisted. The owner does that in YouTube Studio.</li>
+    <li>It never deletes videos.</li>
+    <li>It is not offered to other people, has no user accounts, and shows no ads.</li>
+  </ul>
+
+  <h2>Your data</h2>
+  <p>Read the <a href="privacy-policy.html">Privacy Policy</a> for what clipper accesses, where it is
+  stored, and how to revoke access at any time. Use of clipper is subject to the
+  <a href="terms.html">Terms of Service</a>.</p>
+</main>
+
+<footer>
+  <a href="privacy-policy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+</footer>
+</body>
+</html>
